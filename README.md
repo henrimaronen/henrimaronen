@@ -1,7 +1,7 @@
 <img src="./pic/banner.gif"></img>
 
 ## About me
-- 💻 Software Engineer at [Wolt](https://wolt.com)
+- 💻 Software Engineer at Wolt
 - 🎓 Alumnus of [Hive Helsinki](https://www.hive.fi/en/) (42 Network)
 - 🔭 Currently building AI Tooling
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/henrimaronen/)
